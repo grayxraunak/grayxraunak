@@ -1,5 +1,7 @@
 # Hi, I’m Raunak Masih
 
+<a href="https://github.com/yalongwastaken/git-koi"><img align="right" width="220" src="koi/koi.gif" alt="A pixel koi swimming in a loop, generated from my public GitHub activity" /></a>
+
 I’m a computer science student interested in machine learning and cybersecurity. I work mostly in Python, and I’m especially interested in how to tell when a model is worth using.
 
 My [Formula 1 project](https://github.com/grayxraunak/austin-gp-model) started as a Colab notebook for predicting the United States Grand Prix. Across 57 races, my model used grid positions and recent form to pick 29 winners correctly. Simply picking the driver on pole got 33 right. It was a good reminder to test the simplest idea first.
