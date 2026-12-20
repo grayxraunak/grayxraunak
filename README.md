@@ -12,6 +12,6 @@ My [Formula 1 project](https://github.com/grayxraunak/austin-gp-model) started a
 - [PhishLens](https://github.com/grayxraunak/phishlens-ml) is a small experiment in spotting signs of phishing from the text of a URL. It uses synthetic examples and never opens the links.
 - [Vaani Scholar](https://github.com/grayxraunak/Vaani-Scholar) helps engineering students practise for oral exams. Students can speak or type their answers, review feedback and try a harder or easier question.
 
-**Other tools and languages** · Java, C, C++, Git and Linux
+**Other tools and languages** · Python, C, C++, Git and Linux
 
 [Blog](https://graynature.wordpress.com) · [Instagram](https://instagram.com/grayxraunak) · [Email](mailto:grayxraunak@gmail.com)
