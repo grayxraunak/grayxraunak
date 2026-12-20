@@ -1,0 +1,41 @@
+name: Refresh Git Koi
+on:
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/koi.yml"]
+permissions:
+  contents: write
+concurrency: git-koi
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify and unpack Git Koi 1.0.2
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 https://github.com/yalongwastaken/git-koi/releases/download/v1.0.2/git-koi-1.0.2-x86_64-unknown-linux-musl.tar.gz -o koi.tar.gz
+          echo "2e5ea416ff3667685516b47a8091037ca3c1878267f19b26446a2c41431a776d  koi.tar.gz" | sha256sum -c -
+          tar -xzf koi.tar.gz --strip-components=1 git-koi-1.0.2-x86_64-unknown-linux-musl/git-koi
+      - name: Read public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: '"$RUNNER_TEMP/git-koi" collect "$GITHUB_REPOSITORY_OWNER" --output "$RUNNER_TEMP/activity.json"'
+      - name: Render the animation
+        run: '"$RUNNER_TEMP/git-koi" render "$RUNNER_TEMP/activity.json" --output-dir koi'
+      - name: Publish only changed frames
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add koi/koi.gif
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh Git Koi"
+          gh auth setup-git
+          git push origin HEAD:main
