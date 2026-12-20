@@ -1,16 +1,15 @@
 # Hi, I’m Raunak Masih
 
-I’m a computer science student interested in explainable machine learning and cybersecurity. I like starting with a simple baseline and asking two questions. What changes the prediction? And does the model still work on data it hasn’t seen?
+I’m a computer science student interested in machine learning and cybersecurity. I work mostly in Python, and I’m especially interested in how to tell when a model is worth using.
 
-## Selected projects
+My [Formula 1 project](https://github.com/grayxraunak/austin-gp-model) started as a Colab notebook for predicting the United States Grand Prix. Across 57 races, my model used grid positions and recent form to pick 29 winners correctly. Simply picking the driver on pole got 33 right. It was a good reminder to test the simplest idea first.
 
-| Project | What I explored |
-| --- | --- |
-| [Austin Grand Prix](https://github.com/grayxraunak/austin-gp-model) | How much does qualifying order add to an F1 forecast based on recent form? I compare predictions race by race using only earlier results for training. |
-| [Heart Risk Explainer](https://github.com/grayxraunak/heart-risk-explainer) | How do individual features move a model’s prediction? A Streamlit demo uses SHAP to explain one example at a time. |
-| [PhishLens](https://github.com/grayxraunak/phishlens-ml) | What can the text of a URL tell us? I compare two classifiers on synthetic examples without opening the links. |
-| [Vaani Scholar](https://github.com/grayxraunak/Vaani-Scholar) | How can students practise oral exams at their own pace? The tutor accepts spoken or typed answers and adjusts question difficulty. |
+## Other projects
 
-I work mainly in Python and also use Java, C, C++, Git and Linux.
+- [Heart Risk Explainer](https://github.com/grayxraunak/heart-risk-explainer) uses SHAP to show how each input affects a model’s score. You can change the values in the Streamlit demo and see how the explanation changes.
+- [PhishLens](https://github.com/grayxraunak/phishlens-ml) is a small experiment in spotting signs of phishing from the text of a URL. It uses synthetic examples and never opens the links.
+- [Vaani Scholar](https://github.com/grayxraunak/Vaani-Scholar) helps engineering students practise for oral exams. Students can speak or type their answers, review feedback and try a harder or easier question.
+
+**Other tools and languages** · Java, C, C++, Git and Linux
 
 [Blog](https://graynature.wordpress.com) · [Instagram](https://instagram.com/grayxraunak) · [Email](mailto:grayxraunak@gmail.com)
