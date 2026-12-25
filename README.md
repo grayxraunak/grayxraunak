@@ -3,7 +3,7 @@
 <a href="https://github.com/yalongwastaken/git-koi"><img align="right" width="220" src="koi/koi.gif" alt="A pixel koi swimming in a loop, generated from my public GitHub activity" /></a>
 
 **Computer Science Undergraduate · Artificial Intelligence & Machine Learning**  
-LNCT University, Bhopal, India
+India
 
 I'm interested in how machine learning systems learn, make decisions and fail. My work explores applied machine learning, explainable AI, cybersecurity and intelligent sensing systems.
 
